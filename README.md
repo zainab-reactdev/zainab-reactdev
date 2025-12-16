@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Zainab 👋
 
-<!--
-**zainab-reactdev/zainab-reactdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer specializing in React.js.  
+Currently learning Tailwind CSS and focused on building clean, responsive user interfaces.
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Tailwind CSS (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 What I Do
+- Component-based UI development
+- Responsive design
+- Clean & readable code
+
+## 🌐 Connect with me
+- LinkedIn: https://www.linkedin.com/in/zainab-zulfiqar-721182376
